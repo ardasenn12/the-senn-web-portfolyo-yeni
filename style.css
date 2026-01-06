@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+body {
+    background-color: #080808;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* Navigasyon */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 5%;
+    background: rgba(8, 8, 8, 0.95);
+    border-bottom: 1px solid #1a1a1a;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #00ffcc;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 2rem; }
+nav ul li a {
+    text-decoration: none;
+    color: #555;
+    transition: 0.3s;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+nav ul li a:hover, nav ul li a.active { color: #00ffcc; }
+
+/* İçerik Alanı */
+main {
+    min-height: 100vh;
+    padding: 120px 10% 40px;
+}
+
+.page {
+    display: none;
+    animation: fadeIn 0.5s ease-in-out forwards;
+}
+
+.page.active { display: block; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tipografi ve Kartlar */
+.highlight { color: #00ffcc; }
+h1 { font-size: 3.5rem; margin-bottom: 1rem; letter-spacing: -2px; }
+h2 { color: #00ffcc; font-size: 1.5rem; margin-bottom: 1.5rem; border-left: 3px solid #00ffcc; padding-left: 15px; }
+
+.section-gap { margin-top: 4rem; }
+
+.card {
+    background: #111;
+    padding: 2.5rem;
+    border-radius: 8px;
+    border: 1px solid #1a1a1a;
+}
+
+.career-card {
+    background: linear-gradient(145deg, #111 0%, #0a1a1a 100%);
+    border-color: #004d40;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: #111;
+    padding: 2rem;
+    border: 1px solid #1a1a1a;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: #00ffcc;
+    transform: translateY(-5px);
+}
+
+.btn {
+    background: transparent;
+    color: #00ffcc;
+    border: 1px solid #00ffcc;
+    padding: 1rem 2rem;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 2rem;
+    transition: 0.3s;
+}
+
+.btn:hover { background: #00ffcc; color: #000; box-shadow: 0 0 20px rgba(0, 255, 204, 0.3); }
+
+.p-link { color: #00ffcc; text-decoration: none; font-weight: bold; display: block; margin-top: 1rem; }
+
+.contact-item { margin-bottom: 2rem; }
+.contact-item small { color: #444; display: block; }
+.contact-item p { font-size: 1.3rem; color: #fff; }
+
+@media (max-width: 768px) {
+    h1 { font-size: 2.2rem; }
+    nav ul { display: none; }
+}

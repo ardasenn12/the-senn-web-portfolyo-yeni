@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The_senn | Portfolyo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo" onclick="showPage('home')">The_senn</a>
+        <ul id="nav-links">
+            <li><a href="javascript:void(0)" onclick="showPage('home')" id="link-home" class="active">Ana Sayfa</a></li>
+            <li><a href="javascript:void(0)" onclick="showPage('about')" id="link-about">Hakkımda</a></li>
+            <li><a href="javascript:void(0)" onclick="showPage('projects')" id="link-projects">Projelerim</a></li>
+            <li><a href="javascript:void(0)" onclick="showPage('contact')" id="link-contact">İletişim</a></li>
+        </ul>
+    </nav>
+
+    <main id="content-area">
+        <section id="home" class="page active">
+            <div class="hero">
+                <h1 class="glitch">Gelecek <span class="highlight">Kodlanıyor.</span></h1>
+                <p>Batman Üniversitesi'nden dünyaya uzanan bir yazılım serüveni.</p>
+                <button class="btn" onclick="showPage('about')">Beni Tanı</button>
+            </div>
+        </section>
+
+        <section id="about" class="page">
+            <h2>// Hakkımda</h2>
+            <div class="card">
+                <p>Merhaba, benim adım <strong>Arda</strong>. Batman Üniversitesi Bilgisayar Mühendisliği 1. sınıf öğrencisiyim.</p>
+                <p>Eğitim öğrenim hayatıma <strong>Batman</strong>'da başlayıp <strong>Mardin</strong>'de devam ettim ve şu an tekrardan memleketimde akademik yolculuğuma devam ediyorum.</p>
+                <p>Satranç, futbol ve sağlık sektörüne yoğun bir ilgim var. Yazılımı sadece bir iş değil, bu alanlardaki sorunları çözen bir araç olarak görüyorum.</p>
+            </div>
+
+            <h2 class="section-gap">// Hedef ve Kariyer Planlaması</h2>
+            <div class="card career-card">
+                <p>Gelecekte <strong>The_senn</strong> adındaki hayalimdeki şirketimi kurarak, sağlık başta olmak üzere farklı sektörlerdeki projelerimle küresel ölçekte büyük işlere imza atmak istiyorum. Teknolojinin gücünü toplumsal faydaya dönüştürmek en büyük motivasyonum.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="page">
+            <h2>// Projelerim</h2>
+            <div class="grid">
+                <div class="project-card">
+                    <h3>Web Satranç</h3>
+                    <p>Strateji ve mantığı web platformuna taşıyan projem.</p>
+                    <a href="https://the-senn-web-satran.vercel.app/" target="_blank" class="p-link">İncele →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Sağlık Sistemi</h3>
+                    <p>Sağlık teknolojilerine attığım ilk büyük adım.</p>
+                    <a href="https://the-senn-web-hasta-kayit.vercel.app/" target="_blank" class="p-link">İncele →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page">
+            <h2>// İletişim</h2>
+            <div class="contact-box">
+                <div class="contact-item">
+                    <small>E-POSTA</small>
+                    <p>ardamehmetsirinsen@gmail.com</p>
+                </div>
+                <div class="contact-item">
+                    <small>GSM</small>
+                    <p>0552 730 78 72</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
